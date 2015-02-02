@@ -30,14 +30,20 @@ For each camera a scene strip is added in the VSE. Now with some effect strips y
 6. 'Slideshow properties - Effect length': The duration of the transition between to sequences.
 7. 'Effect settings': How the effects are added from the list. Cyclic (top to bottom) or at random.
 8. 'Effect settings': Adding effect to the list. 
- - Cross (Gamma) and 
- - Wipe (Single, Double, Iris and Clock).
+ - Cross 
+ - Wipe-Single
+ - Wipe-Double
+ - Wipe-Iris
+ - Wipe-Clock
 9. 'Effect settings': Remove selected effect from the list.
 10. 'Effect settings': Move selected effect up/down.
 11. 'Effect settings': Extra menu, adding effect to manually selected strips in the VSE. Allowed strip types are: Image, Movie, Scene and Meta.
 12. 'Effect settings': Effect name in the list.
 13. 'Effect settings': Effect type.
-14. 'Effect settings': Settings for the selected effect. Cross: Gamma or Normal. Wipe:
+14. 'Effect settings': Settings for the selected effect. 
+ - Cross: Gamma or Normal
+ - Wipe: Direction (In/Out), Blur Width and Angle (for Single and Double)
+   - hkllk
 15. 'Setup slideshow':
 16. 'Camera navigation':
 
