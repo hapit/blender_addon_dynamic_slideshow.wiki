@@ -37,15 +37,18 @@ For each camera a scene strip is added in the VSE. Now with some effect strips y
  - Wipe-Clock
 9. 'Effect settings': Remove selected effect from the list.
 10. 'Effect settings': Move selected effect up/down.
-11. 'Effect settings': Extra menu, adding effect to manually selected strips in the VSE. Allowed strip types are: Image, Movie, Scene and Meta.
+11. 'Effect settings': Extra menu, adding effect to manually selected strips in the VSE. Allowed strip types are: Image, Movie, Scene and Meta. Default is Cross (Gamma).
 12. 'Effect settings': Effect name in the list.
 13. 'Effect settings': Effect type.
 14. 'Effect settings': Settings for the selected effect. 
  - Cross: Gamma or Normal
- - Wipe: Direction (In/Out), Blur Width and Angle (for Single and Double)
-   - hkllk
-15. 'Setup slideshow':
+ - Wipe: 
+   - Direction (In/Out)
+   - Blur Width
+   - Angle (for Single and Double)
+15. 'Setup slideshow': Adds cameras and sequences with effects.
 16. 'Camera navigation':
+ - 
 
 # How to use
 ## Step by step
@@ -57,7 +60,7 @@ Click the 'Images as Planes' button. Enable 'Align Planes' and set the offset so
 5. Click the 'Add camera' button. **Use the button**, because it also sets some properties.
 6. Move and animate the added camera as you like. This will be the default for all added cameras, so be carefull.
 7. Set the slideshow properties.
-6. Click the 'Setup slideshow' button. It adds the cameras and sequences.
+6. Click the 'Setup slideshow' button.
 7. Now your able to move/animate each camera. With camera view enabled you can move with the 'Camera navigation' buttons or select a sequence and use the 'Activate camera from current sequence' button to jump to the selected sequence camera. 
 
 
