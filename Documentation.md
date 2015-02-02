@@ -34,9 +34,7 @@ For each camera a scene strip is added in the VSE. Now with some effect strips y
 11. 'Effect settings': Extra menu, adding effect to manually selected strips in the VSE. Allowed strip types are: Image, Movie, Scene and Meta.
 12. 'Effect settings': Effect name in the list.
 13. 'Effect settings': Effect type.
-14. 'Effect settings': Settings for the selected effect. 
-Cross: Gamma or Normal. 
-Wipe:
+14. 'Effect settings': Settings for the selected effect. Cross: Gamma or Normal. Wipe:
 15. 'Setup slideshow':
 16. 'Camera navigation':
 
