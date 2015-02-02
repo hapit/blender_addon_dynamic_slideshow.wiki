@@ -7,24 +7,8 @@ I have seen the tutorial mentioned above and wanted to use the method without do
 The addon needs the 'images as planes' addon for adding the images. After that each image plane gets a camera. Now its possible to move and animate every camera to match the image plane.
 For each camera a scene strip is added in the VSE. Now with some effect strips you have your moving slideshow.
 
-# How to use
-## Step by step
-1. Install and enable the Addon (http://blender.org/manual/extensions/python/add_ons.html)
-2. In the tool shelve open the 'Slideshow' panel
-3. Click the 'Init scene' button to set 'Blender Render' and OpenGL settings.
-4. ![Images as planes options] (https://raw.githubusercontent.com/hapit/blender_addon_dynamic_slideshow/doc_pics/images_as_planes_options.png)
-Click the 'Images as Planes' button. Enable 'Align Planes' and set the offset so you can zoom in and out without having the previous/next image visible in the camera. Enable 'Shadless' Material for rendering.  
-5. Click the 'Add camera' button. **Use the button**, because it also sets some properties.
-6. Move and animate the added camera as you like. This will be the default for all added cameras, so be carefull.
-7. Set the slideshow properties:
-  - 'Start frame': Frame where the first sequence is added to the VSE.
-  - 'Length': The lenght of the sequence **without the effect length**. The complete length of a middle sequence is this length plus two times the effect length.
-  - 'Effect length': The duration of the transition between to sequences.
-6. Click the 'Setup slideshow' button. It adds the cameras and sequences.
-7. Now your able to move/animate each camera. With camera view enabled you can move with the 'Camera navigation' buttons or select a sequence and use the 'Activate camera from current sequence' button to jump to the selected sequence camera. 
-
-## Addon planel and views explained
-### View
+## Addon planel and views
+### Views
 ![Screenshot](https://raw.githubusercontent.com/hapit/blender_addon_dynamic_slideshow/doc_pics/screenshot.png)
 (image used in screenshot https://unsplash.com/ from Oisin Conolly http://oacdesigns.com/portfolio/)
 
@@ -36,7 +20,38 @@ Click the 'Images as Planes' button. Enable 'Align Planes' and set the offset so
 6. The 'Refresh Sequencer' button. Use often if something isn't displaying in the preview as it should.
 
 ### Panel
-![Screenshot](https://raw.githubusercontent.com/hapit/blender_addon_dynamic_slideshow/doc_pics/dynamic_slideshow_panel.png)
+![Screenshot](https://github.com/hapit/blender_addon_dynamic_slideshow/raw/doc_pics/dyn_slideshow_panel.png)
+1. 'Init scene': Setting properties for the slideshow
+2. 'Images as Planes': Starts the addon, it has to be enabled.
+3. 'Add Camera': Adds default camera and sets some properties.
+4. 'Slideshow properties - Start frame': Frame where the first sequence is added to the VSE.
+5. 'Slideshow properties - Length': The lenght of the sequence **without the effect length**. The complete length of a middle sequence is this length plus two times the effect length.
+6. 'Slideshow properties - Effect length': The duration of the transition between to sequences.
+7. 'Effect settings': How the effects are added from the list. Cyclic (top to bottom) or at random.
+8. 'Effect settings': Adding effect to the list. Cross (Gamma) and Wipe (Single, Double, Iris and Clock).
+9. 'Effect settings': Remove selected effect from the list.
+10. 'Effect settings': Move selected effect up/down.
+11. 'Effect settings': Extra menu, adding effect to manually selected strips in the VSE. Allowed strip types are: Image, Movie, Scene and Meta.
+12. 'Effect settings': Effect name in the list.
+13. 'Effect settings': Effect type.
+14. 'Effect settings': Settings for the selected effect. 
+   - Cross: Gamma or Normal. 
+   - Wipe:
+15. 'Setup slideshow':
+16. 'Camera navigation':
+
+# How to use
+## Step by step
+1. Install and enable the Addon (http://blender.org/manual/extensions/python/add_ons.html)
+2. In the tool shelve open the 'Slideshow' panel
+3. Click the 'Init scene' button to set 'Blender Render' and OpenGL settings.
+4. ![Images as planes options] (https://raw.githubusercontent.com/hapit/blender_addon_dynamic_slideshow/doc_pics/images_as_planes_options.png)
+Click the 'Images as Planes' button. Enable 'Align Planes' and set the offset so you can zoom in and out without having the previous/next image visible in the camera. Enable 'Shadless' Material for rendering.  
+5. Click the 'Add camera' button. **Use the button**, because it also sets some properties.
+6. Move and animate the added camera as you like. This will be the default for all added cameras, so be carefull.
+7. Set the slideshow properties.
+6. Click the 'Setup slideshow' button. It adds the cameras and sequences.
+7. Now your able to move/animate each camera. With camera view enabled you can move with the 'Camera navigation' buttons or select a sequence and use the 'Activate camera from current sequence' button to jump to the selected sequence camera. 
 
 
 # Tips and tricks
