@@ -48,7 +48,8 @@ For each camera a scene strip is added in the VSE. Now with some effect strips y
    - Angle (for Single and Double)
 15. 'Setup slideshow': Adds cameras and sequences with effects.
 16. 'Camera navigation':
- - 
+ - 'Activate camera from current sequence': jump to the selected sequence camera. 
+ - 'Previous/Next': Navigate through the strips.
 
 # How to use
 ## Step by step
@@ -58,13 +59,14 @@ For each camera a scene strip is added in the VSE. Now with some effect strips y
 4. ![Images as planes options] (https://raw.githubusercontent.com/hapit/blender_addon_dynamic_slideshow/doc_pics/images_as_planes_options.png)
 Click the 'Images as Planes' button. Enable 'Align Planes' and set the offset so you can zoom in and out without having the previous/next image visible in the camera. Enable 'Shadless' Material for rendering.  
 5. Click the 'Add camera' button. **Use the button**, because it also sets some properties.
-6. Move and animate the added camera as you like. This will be the default for all added cameras, so be carefull.
+6. Move and animate the added camera as you like. This will be the default for all added cameras, so be careful.
 7. Set the slideshow properties.
 6. Click the 'Setup slideshow' button.
 7. Now your able to move/animate each camera. With camera view enabled you can move with the 'Camera navigation' buttons or select a sequence and use the 'Activate camera from current sequence' button to jump to the selected sequence camera. 
 
 
 # Tips and tricks
+- Adding effects is also possible for own strips.
 - I use the 'Video Editing' screen layout and change the 'Graph Editor' to '3D View'
 - If something is not displayed in the 3D View or VSE preview then check following shading options:
 
