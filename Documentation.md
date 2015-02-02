@@ -21,6 +21,7 @@ For each camera a scene strip is added in the VSE. Now with some effect strips y
 
 ### Panel
 ![Screenshot](https://github.com/hapit/blender_addon_dynamic_slideshow/raw/doc_pics/dyn_slideshow_panel.png)
+
 1. 'Init scene': Setting properties for the slideshow
 2. 'Images as Planes': Starts the addon, it has to be enabled.
 3. 'Add Camera': Adds default camera and sets some properties.
