@@ -41,13 +41,13 @@ For each camera a scene strip is added in the VSE. Now with some effect strips y
 12. 'Effect settings': Effect name in the list.
 13. 'Effect settings': Effect type.
 14. 'Effect settings': Settings for the selected effect. 
- * Cross: 
-  ** Gamma
-  ** Normal
- * Wipe: 
-  ** Direction (In/Out)
-  ** Blur Width
-  ** Angle (for Single and Double)
+ - Cross: 
+    - Gamma
+    - Normal
+ - Wipe: 
+    - Direction (In/Out)
+    - Blur Width
+    - Angle (for Single and Double)
 15. 'Setup slideshow': Adds cameras and sequences with effects.
 16. 'Camera navigation':
  * 'Activate camera from current sequence': jump to the selected sequence camera. 
