@@ -24,6 +24,7 @@ Click the 'Images as Planes' button. Enable 'Align Planes' and set the offset so
 7. Now your able to move/animate each camera. With camera view enabled you can move with the 'Camera navigation' buttons or select a sequence and use the 'Activate camera from current sequence' button to jump to the selected sequence camera. 
 
 ## Addon planel and views explained
+### View
 ![Screenshot](https://raw.githubusercontent.com/hapit/blender_addon_dynamic_slideshow/doc_pics/screenshot.png)
 (image used in screenshot https://unsplash.com/ from Oisin Conolly http://oacdesigns.com/portfolio/)
 
@@ -33,6 +34,10 @@ Click the 'Images as Planes' button. Enable 'Align Planes' and set the offset so
 4. The VSE preview
 5. The OpenGL render buttons
 6. The 'Refresh Sequencer' button. Use often if something isn't displaying in the preview as it should.
+
+### Panel
+![Screenshot](https://raw.githubusercontent.com/hapit/blender_addon_dynamic_slideshow/doc_pics/dynamic_slideshow_panel.png)
+
 
 # Tips and tricks
 - I use the 'Video Editing' screen layout and change the 'Graph Editor' to '3D View'
