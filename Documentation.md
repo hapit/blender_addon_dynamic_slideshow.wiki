@@ -29,7 +29,9 @@ For each camera a scene strip is added in the VSE. Now with some effect strips y
 5. 'Slideshow properties - Length': The lenght of the sequence **without the effect length**. The complete length of a middle sequence is this length plus two times the effect length.
 6. 'Slideshow properties - Effect length': The duration of the transition between to sequences.
 7. 'Effect settings': How the effects are added from the list. Cyclic (top to bottom) or at random.
-8. 'Effect settings': Adding effect to the list. Cross (Gamma) and Wipe (Single, Double, Iris and Clock).
+8. 'Effect settings': Adding effect to the list. 
+ - Cross (Gamma) and 
+ - Wipe (Single, Double, Iris and Clock).
 9. 'Effect settings': Remove selected effect from the list.
 10. 'Effect settings': Move selected effect up/down.
 11. 'Effect settings': Extra menu, adding effect to manually selected strips in the VSE. Allowed strip types are: Image, Movie, Scene and Meta.
