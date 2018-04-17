@@ -58,7 +58,7 @@ For each camera a scene strip is added in the VSE. Now with some effect strips y
 1. Install and enable the Addon (http://blender.org/manual/extensions/python/add_ons.html)
 2. In the tool shelve open the 'Slideshow' panel
 3. Click the 'Init scene' button to set 'Blender Render' and OpenGL settings.
-4. ![Images as planes options] (https://raw.githubusercontent.com/hapit/blender_addon_dynamic_slideshow/doc_pics/images_as_planes_options.png)
+4. ![Images as planes options](https://raw.githubusercontent.com/hapit/blender_addon_dynamic_slideshow/doc_pics/images_as_planes_options.png)
 Click the 'Images as Planes' button. Enable 'Align Planes' and set the offset so you can zoom in and out without having the previous/next image visible in the camera. Enable 'Shadless' Material for rendering.  
 5. Click the 'Add camera' button. **Use the button**, because it also sets some properties.
 6. Move and animate the added camera as you like. This will be the default for all added cameras, so be careful.
